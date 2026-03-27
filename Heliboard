@@ -1,0 +1,1009 @@
+[
+  [
+     {
+        "$":"shift_state_selector",
+        "default":{
+          "label":"1",
+          "popup":{
+            "relevant":[
+              { "label":"⅟" },
+              { "label":"¹" },
+              { "label":"₁" }
+            ]
+          }
+        },
+        "manualOrLocked":{
+          "label":"!",
+          "popup":{
+            "relevant":[
+              { "label":"¡" },
+              { "label":"‽" },
+              { "label":"⸮" }
+            ]
+          }
+        }
+     },
+     {
+        "$":"shift_state_selector",
+        "default":{
+          "label":"2",
+          "popup":{
+            "relevant":[
+              { "label":"½" },
+              { "label":"²" },
+              { "label":"₂" }
+            ]
+          }
+        },
+        "manualOrLocked":{
+          "label":"@",
+          "popup":{
+            "relevant":[
+              { "label":"§" }
+            ]
+          }
+        }
+     },
+     {
+        "$":"shift_state_selector",
+        "default":{
+          "label":"3",
+          "popup":{
+            "relevant":[
+              { "label":"↉" },
+              { "label":"⅓" },
+              { "label":"⅔" },
+              { "label":"³" },
+              { "label":"₃" }
+            ]
+          }
+        },
+        "manualOrLocked":{
+          "label":"#",
+          "popup":{
+            "relevant":[
+              { "label":"№" },
+              { "label":"º" }
+            ]
+          }
+        }
+     },
+     {
+        "$":"shift_state_selector",
+        "default":{
+          "label":"4",
+          "popup":{
+            "relevant":[
+              { "label":"¼" },
+              { "label":"¾" },
+              { "label":"⁴" },
+              { "label":"₄" }
+            ]
+          }
+        },
+        "manualOrLocked":{
+          "label":"$",
+          "popup":{
+            "relevant":[
+              { "label":"€" },
+              { "label":"£" },
+              { "label":"¥" },
+              { "label":"₩" },
+              { "label":"֏" },
+              { "label":"₱" },
+              { "label":"₽" },
+              { "label":"₹" },
+              { "label":"ƒ" },
+              { "label":"₹" },
+              { "label":"₴" },
+              { "label":"₺" },
+              { "label":"¢" }
+            ]
+          }
+        }
+     },
+     {
+        "$":"shift_state_selector",
+        "default":{
+          "label":"5",
+          "popup":{
+            "relevant":[
+              { "label":"⅕" },
+              { "label":"⅖" },
+              { "label":"⅗" },
+              { "label":"⅘" },
+              { "label":"⁵" },
+              { "label":"₅" }
+            ]
+          }
+        },
+        "manualOrLocked":{
+          "label":"%",
+          "popup":{
+            "relevant":[
+              { "label":"‰" },
+              { "label":"÷" },
+              { "label":"√" }
+            ]
+          }
+        }
+     },
+     {
+        "$":"shift_state_selector",
+        "default":{
+          "label":"6",
+          "popup":{
+            "relevant":[
+              { "label":"⅙" },
+              { "label":"⅚" },
+              { "label":"⁶" },
+              { "label":"₆" }
+            ]
+          }
+        },
+        "manualOrLocked":{
+          "label":"^",
+          "popup":{
+            "relevant":[
+              { "label":"`" },
+              { "label":"~" },
+              { "label":"'" },
+              { "label":"\"" },
+              { "label":"ˇ" },
+              { "label":"°" }
+            ]
+          }
+        }
+     },
+     {
+        "$":"shift_state_selector",
+        "default":{
+          "label":"7",
+          "popup":{
+            "relevant":[
+              { "label":"⅐" },
+              { "label":"⁷" },
+              { "label":"₇" }
+            ]
+          }
+        },
+        "manualOrLocked":{
+          "label":"&",
+          "popup":{
+            "relevant":[
+              { "label":"¶" }
+            ]
+          }
+        }
+     },
+     {
+        "$":"shift_state_selector",
+        "default":{
+          "label":"8",
+          "popup":{
+            "relevant":[
+              { "label":"⅛" },
+              { "label":"⅜" },
+              { "label":"⅝" },
+              { "label":"⅞" },
+              { "label":"⁸" },
+              { "label":"₈" }
+            ]
+          }
+        },
+        "manualOrLocked":{
+          "label":"*",
+          "popup":{
+            "relevant":[
+              { "label":"†" },
+              { "label":"‡" },
+              { "label":"★" }
+            ]
+          }
+        }
+     },
+     {
+        "$":"shift_state_selector",
+        "default":{
+          "label":"9",
+          "popup":{
+            "relevant":[
+              { "label":"⅑" },
+              { "label":"⁹" },
+              { "label":"₉" }
+            ]
+          }
+        },
+        "manualOrLocked":{
+          "label":"(",
+          "popup":{
+            "relevant":[
+              { "label":"{" },
+              { "label":"[" },
+              { "label":"<" }
+            ]
+          }
+        }
+     },
+     {
+        "$":"shift_state_selector",
+        "default":{
+          "label":"0",
+          "popup":{
+            "relevant":[
+              { "label":"⁄" },
+              { "label":"⁰" },
+              { "label":"₀" }
+            ]
+          }
+        },
+        "manualOrLocked":{
+          "label":")",
+          "popup":{
+            "relevant":[
+              { "label":"}" },
+              { "label":"]" },
+              { "label":">" }
+            ]
+          }
+        }
+     }
+  ],
+
+  
+  [
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"q"
+      },
+      "manualOrLocked":{
+        "label":"Q"
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"w",
+        "popup":{
+          "relevant":[
+            { "label":"ẃ" },
+            { "label":"ẁ" },
+            { "label":"ŵ" },
+            { "label":"ẅ" },
+            { "label":"ẇ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"W",
+        "popup":{
+          "relevant":[
+            { "label":"Ẃ" },
+            { "label":"Ẁ" },
+            { "label":"Ŵ" },
+            { "label":"Ẅ" },
+            { "label":"Ẇ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"e",
+        "popup":{
+          "relevant":[
+            { "label":"é" },
+            { "label":"è" },
+            { "label":"ê" },
+            { "label":"ě" },
+            { "label":"ĕ" },
+            { "label":"ẽ" },
+            { "label":"ë" },
+            { "label":"ė" },
+            { "label":"ē" },
+            { "label":"ȩ" },
+            { "label":"ę" },
+            { "label":"ə" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"E",
+        "popup":{
+          "relevant":[
+            { "label":"É" },
+            { "label":"È" },
+            { "label":"Ê" },
+            { "label":"Ě" },
+            { "label":"Ĕ" },
+            { "label":"Ẽ" },
+            { "label":"Ë" },
+            { "label":"Ė" },
+            { "label":"Ē" },
+            { "label":"Ȩ" },
+            { "label":"Ę" },
+            { "label":"Ə" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"r",
+        "popup":{
+          "relevant":[
+            { "label":"ŕ" },
+            { "label":"ř" },
+            { "label":"ṙ" },
+            { "label":"ŗ" },
+            { "label":"ɍ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"R",
+        "popup":{
+          "relevant":[
+            { "label":"Ŕ" },
+            { "label":"Ř" },
+            { "label":"Ṙ" },
+            { "label":"Ŗ" },
+            { "label":"Ɍ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"t",
+        "popup":{
+          "relevant":[
+            { "label":"ť" },
+            { "label":"ṫ" },
+            { "label":"ţ" },
+            { "label":"ț" },
+            { "label":"ŧ" },
+            { "label":"þ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"T",
+        "popup":{
+          "relevant":[
+            { "label":"Ť" },
+            { "label":"Ţ" },
+            { "label":"Ț" },
+            { "label":"Ṫ" },
+            { "label":"Ŧ" },
+            { "label":"Þ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"y",
+        "popup":{
+          "relevant":[
+            { "label":"ý" },
+            { "label":"ỳ" },
+            { "label":"ŷ" },
+            { "label":"ỹ" },
+            { "label":"ÿ" },
+            { "label":"ẏ" },
+            { "label":"ȳ" },
+            { "label":"ɏ" },
+            { "label":"ĳ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"Y",
+        "popup":{
+          "relevant":[
+            { "label":"Ý" },
+            { "label":"Ỳ" },
+            { "label":"Ŷ" },
+            { "label":"Ỹ" },
+            { "label":"Ÿ" },
+            { "label":"Ẏ" },
+            { "label":"Ȳ" },
+            { "label":"Ɏ" },
+            { "label":"Ĳ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"u",
+        "popup":{
+          "relevant":[
+            { "label":"ú" },
+            { "label":"ű" },
+            { "label":"ù" },
+            { "label":"û" },
+            { "label":"ǔ" },
+            { "label":"ŭ" },
+            { "label":"ũ" },
+            { "label":"ü" },
+            { "label":"ū" },
+            { "label":"ů" },
+            { "label":"ų" },
+            { "label":"ǘ" },
+            { "label":"ǜ" },
+            { "label":"ǚ" },
+            { "label":"ǖ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"U",
+        "popup":{
+          "relevant":[
+            { "label":"Ú" },
+            { "label":"Ű" },
+            { "label":"Ù" },
+            { "label":"Û" },
+            { "label":"Ǔ" },
+            { "label":"Ŭ" },
+            { "label":"Ũ" },
+            { "label":"Ü" },
+            { "label":"Ū" },
+            { "label":"Ů" },
+            { "label":"Ų" },
+            { "label":"Ǘ" },
+            { "label":"Ǜ" },
+            { "label":"Ǚ" },
+            { "label":"Ǖ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "unshifted":{
+        "label":"i",
+        "popup":{
+          "relevant":[
+            { "label":"í" },
+            { "label":"ì" },
+            { "label":"î" },
+            { "label":"ǐ" },
+            { "label":"ĭ" },
+            { "label":"ĩ" },
+            { "label":"ï" },
+            { "label":"ī" },
+            { "label":"į" },
+            { "label":"ɨ" },
+            { "label":"ı" }
+          ]
+        }
+      },
+      "default":{
+        "label":"I",
+        "popup":{
+          "relevant":[
+            { "label":"Í" },
+            { "label":"Ì" },
+            { "label":"Î" },
+            { "label":"Ǐ" },
+            { "label":"Ĭ" },
+            { "label":"Ĩ" },
+            { "label":"Ï" },
+            { "label":"Ī" },
+            { "label":"Į" },
+            { "label":"Ɨ" },
+            { "label":"İ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"o",
+        "popup":{
+          "relevant":[
+            { "label":"ó" },
+            { "label":"ő" },
+            { "label":"ò" },
+            { "label":"ô" },
+            { "label":"ǒ" },
+            { "label":"ŏ" },
+            { "label":"õ" },
+            { "label":"ö" },
+            { "label":"ȯ" },
+            { "label":"ō" },
+            { "label":"ǫ" },
+            { "label":"ø" },
+            { "label":"œ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"O",
+        "popup":{
+          "relevant":[
+            { "label":"Ó" },
+            { "label":"Ő" },
+            { "label":"Ò" },
+            { "label":"Ô" },
+            { "label":"Ǒ" },
+            { "label":"Ŏ" },
+            { "label":"Õ" },
+            { "label":"Ö" },
+            { "label":"Ȯ" },
+            { "label":"Ō" },
+            { "label":"Ǫ" },
+            { "label":"Ø" },
+            { "label":"Œ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"p",
+        "popup":{
+          "relevant":[
+            { "label":"ṕ" },
+            { "label":"ṗ" },
+            { "label":"ᵽ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"P",
+        "popup":{
+          "relevant":[
+            { "label":"Ṕ" },
+            { "label":"Ᵽ" },
+            { "label":"Ṗ" }
+          ]
+        }
+      }
+    }
+  ],
+
+
+  [
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"a",
+        "popup":{
+          "relevant":[
+            { "label":"á" },
+            { "label":"à" },
+            { "label":"â" },
+            { "label":"ǎ" },
+            { "label":"ă" },
+            { "label":"ã" },
+            { "label":"ä" },
+            { "label":"ȧ" },
+            { "label":"ā" },
+            { "label":"å" },
+            { "label":"ă" },
+            { "label":"ą" },
+            { "label":"ⱥ" },
+            { "label":"æ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"A",
+        "popup":{
+          "relevant":[
+            { "label":"Á" },
+            { "label":"À" },
+            { "label":"Â" },
+            { "label":"Ǎ" },
+            { "label":"Ă" },
+            { "label":"Ã" },
+            { "label":"Ä" },
+            { "label":"Ȧ" },
+            { "label":"Ā" },
+            { "label":"Å" },
+            { "label":"Ă" },
+            { "label":"Ą" },
+            { "label":"Ⱥ" },
+            { "label":"Æ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"s",
+        "popup":{
+          "relevant":[
+            { "label":"ś" },
+            { "label":"ŝ" },
+            { "label":"š" },
+            { "label":"ṡ" },
+            { "label":"ş" },
+            { "label":"ș" },
+            { "label":"ß" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"S",
+        "popup":{
+          "relevant":[
+            { "label":"Ś" },
+            { "label":"Ŝ" },
+            { "label":"Š" },
+            { "label":"Ṡ" },
+            { "label":"Ş" },
+            { "label":"Ș" },
+            { "label":"ẞ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"d",
+        "popup":{
+          "relevant":[
+            { "label":"ď" },
+            { "label":"ḋ" },
+            { "label":"ḑ" },
+            { "label":"đ" },
+            { "label":"ð" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"D",
+        "popup":{
+          "relevant":[
+            { "label":"Ď" },
+            { "label":"Ḋ" },
+            { "label":"Ḑ" },
+            { "label":"Đ" },
+            { "label":"Ð" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"f",
+        "popup":{
+          "relevant":[
+            { "label":"ḟ" },
+            { "label":"ꞙ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"F",
+        "popup":{
+          "relevant":[
+            { "label":"Ḟ" },
+            { "label":"Ꞙ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"g",
+        "popup":{
+          "relevant":[
+            { "label":"ǵ" },
+            { "label":"ĝ" },
+            { "label":"ǧ" },
+            { "label":"ğ" },
+            { "label":"ġ" },
+            { "label":"ḡ" },
+            { "label":"ģ" },
+            { "label":"ǥ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"G",
+        "popup":{
+          "relevant":[
+            { "label":"Ǵ" },
+            { "label":"Ĝ" },
+            { "label":"Ǧ" },
+            { "label":"Ğ" },
+            { "label":"Ġ" },
+            { "label":"Ḡ" },
+            { "label":"Ģ" },
+            { "label":"Ǥ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"h",
+        "popup":{
+          "relevant":[
+            { "label":"ĥ" },
+            { "label":"ȟ" },
+            { "label":"ḧ" },
+            { "label":"ḣ" },
+            { "label":"ḩ" },
+            { "label":"ħ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"H",
+        "popup":{
+          "relevant":[
+            { "label":"Ĥ" },
+            { "label":"Ȟ" },
+            { "label":"Ḧ" },
+            { "label":"Ḣ" },
+            { "label":"Ḩ" },
+            { "label":"Ħ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"j",
+        "popup":{
+          "relevant":[
+            { "label":"ĵ" },
+            { "label":"ɉ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"J",
+        "popup":{
+          "relevant":[
+            { "label":"Ĵ" },
+            { "label":"Ɉ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"k",
+        "popup":{
+          "relevant":[
+            { "label":"ḱ" },
+            { "label":"ǩ" },
+            { "label":"ķ" },
+            { "label":"ꝁ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"K",
+        "popup":{
+          "relevant":[
+            { "label":"Ḱ" },
+            { "label":"Ǩ" },
+            { "label":"Ķ" },
+            { "label":"Ꝁ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"l",
+        "popup":{
+          "relevant":[
+            { "label":"ĺ" },
+            { "label":"ł" },
+            { "label":"ľ" },
+            { "label":"ŀ" },
+            { "label":"ļ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"L",
+        "popup":{
+          "relevant":[
+            { "label":"Ĺ" },
+            { "label":"Ł" },
+            { "label":"Ľ" },
+            { "label":"Ŀ" },
+            { "label":"Ļ" }
+          ]
+        }
+      }
+    }
+  ],
+
+  [
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"z",
+        "popup":{
+          "relevant":[
+            { "label":"ź" },
+            { "label":"ẑ" },
+            { "label":"ž" },
+            { "label":"ż" },
+            { "label":"ƶ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"Z",
+        "popup":{
+          "relevant":[
+            { "label":"Ź" },
+            { "label":"Ẑ" },
+            { "label":"Ž" },
+            { "label":"Ż" },
+            { "label":"Ƶ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"x",
+        "popup":{
+          "relevant":[
+            { "label":"ẍ" },
+            { "label":"ẋ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"X",
+        "popup":{
+          "relevant":[
+            { "label":"Ẍ" },
+            { "label":"Ẋ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"c",
+        "popup":{
+          "relevant":[
+            { "label":"ć" },
+            { "label":"ĉ" },
+            { "label":"č" },
+            { "label":"ċ" },
+            { "label":"ç" },
+            { "label":"ȼ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"C",
+        "popup":{
+          "relevant":[
+            { "label":"Ć" },
+            { "label":"Ĉ" },
+            { "label":"Č" },
+            { "label":"Ċ" },
+            { "label":"Ç" },
+            { "label":"Ȼ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"v",
+        "popup":{
+          "relevant":[
+            { "label":"ṽ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"V",
+        "popup":{
+          "relevant":[
+            { "label":"Ṽ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"b",
+        "popup":{
+          "relevant":[
+            { "label":"ḃ" },
+            { "label":"ƀ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"B",
+        "popup":{
+          "relevant":[
+            { "label":"Ḃ" },
+            { "label":"Ƀ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"n",
+        "popup":{
+          "relevant":[
+            { "label":"ń" },
+            { "label":"ǹ" },
+            { "label":"ň" },
+            { "label":"ñ" },
+            { "label":"ṅ" },
+            { "label":"ņ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"N",
+        "popup":{
+          "relevant":[
+            { "label":"Ń" },
+            { "label":"Ǹ" },
+            { "label":"Ň" },
+            { "label":"Ñ" },
+            { "label":"Ṅ" },
+            { "label":"Ņ" }
+          ]
+        }
+      }
+    },
+    {
+      "$":"shift_state_selector",
+      "default":{
+        "label":"m",
+        "popup":{
+          "relevant":[
+            { "label":"ḿ" },
+            { "label":"ṁ" }
+          ]
+        }
+      },
+      "manualOrLocked":{
+        "label":"M",
+        "popup":{
+          "relevant":[
+            { "label":"Ḿ" },
+            { "label":"Ṁ" }
+          ]
+        }
+      }
+    }
+  ]
+]
