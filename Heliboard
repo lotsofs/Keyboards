@@ -8,7 +8,8 @@
             "relevant":[
               { "label":"⅟" },
               { "label":"¹" },
-              { "label":"₁" }
+              { "label":"₁" },
+              { "label":"!fixedColumnOrder!3" }
             ]
           }
         },
@@ -18,7 +19,8 @@
             "relevant":[
               { "label":"¡" },
               { "label":"‽" },
-              { "label":"⸮" }
+              { "label":"⸮" },
+              { "label":"!fixedColumnOrder!3" }
             ]
           }
         }
@@ -31,7 +33,8 @@
             "relevant":[
               { "label":"½" },
               { "label":"²" },
-              { "label":"₂" }
+              { "label":"₂" },
+              { "label":"!fixedColumnOrder!3" }
             ]
           }
         },
@@ -39,7 +42,8 @@
           "label":"@",
           "popup":{
             "relevant":[
-              { "label":"§" }
+              { "label":"§" },
+              { "label":"!fixedColumnOrder!1" }
             ]
           }
         }
@@ -54,7 +58,8 @@
               { "label":"⅓" },
               { "label":"⅔" },
               { "label":"³" },
-              { "label":"₃" }
+              { "label":"₃" },
+              { "label":"!fixedColumnOrder!5" }
             ]
           }
         },
@@ -63,7 +68,8 @@
           "popup":{
             "relevant":[
               { "label":"№" },
-              { "label":"º" }
+              { "label":"º" },
+              { "label":"!fixedColumnOrder!2" }
             ]
           }
         }
@@ -77,7 +83,8 @@
               { "label":"¼" },
               { "label":"¾" },
               { "label":"⁴" },
-              { "label":"₄" }
+              { "label":"₄" },
+              { "label":"!fixedColumnOrder!4" }
             ]
           }
         },
@@ -94,10 +101,11 @@
               { "label":"₽" },
               { "label":"₹" },
               { "label":"ƒ" },
-              { "label":"₹" },
               { "label":"₴" },
               { "label":"₺" },
-              { "label":"¢" }
+              { "label":"¢" },
+              { "label":"!fixedColumnOrder!0" },
+              { "label":"!fixedColumnOrder!5" }
             ]
           }
         }
@@ -113,7 +121,9 @@
               { "label":"⅗" },
               { "label":"⅘" },
               { "label":"⁵" },
-              { "label":"₅" }
+              { "label":"₅" },
+              { "label":"!fixedColumnOrder!0" },
+              { "label":"!fixedColumnOrder!5" }
             ]
           }
         },
@@ -123,7 +133,8 @@
             "relevant":[
               { "label":"‰" },
               { "label":"÷" },
-              { "label":"√" }
+              { "label":"√" },
+              { "label":"!fixedColumnOrder!3" }
             ]
           }
         }
@@ -137,7 +148,8 @@
               { "label":"⅙" },
               { "label":"⅚" },
               { "label":"⁶" },
-              { "label":"₆" }
+              { "label":"₆" },
+              { "label":"!fixedColumnOrder!4" }
             ]
           }
         },
@@ -150,7 +162,9 @@
               { "label":"'" },
               { "label":"\"" },
               { "label":"ˇ" },
-              { "label":"°" }
+              { "label":"°" },
+              { "label":"!fixedColumnOrder!0" },
+              { "label":"!fixedColumnOrder!5" }
             ]
           }
         }
@@ -163,7 +177,8 @@
             "relevant":[
               { "label":"⅐" },
               { "label":"⁷" },
-              { "label":"₇" }
+              { "label":"₇" },
+              { "label":"!fixedColumnOrder!3" }
             ]
           }
         },
@@ -171,7 +186,8 @@
           "label":"&",
           "popup":{
             "relevant":[
-              { "label":"¶" }
+              { "label":"¶" },
+              { "label":"!fixedColumnOrder!1" }
             ]
           }
         }
@@ -187,7 +203,9 @@
               { "label":"⅝" },
               { "label":"⅞" },
               { "label":"⁸" },
-              { "label":"₈" }
+              { "label":"₈" },
+              { "label":"!fixedColumnOrder!0" },
+              { "label":"!fixedColumnOrder!5" }
             ]
           }
         },
@@ -197,7 +215,8 @@
             "relevant":[
               { "label":"†" },
               { "label":"‡" },
-              { "label":"★" }
+              { "label":"★" },
+              { "label":"!fixedColumnOrder!3" }
             ]
           }
         }
@@ -210,7 +229,8 @@
             "relevant":[
               { "label":"⅑" },
               { "label":"⁹" },
-              { "label":"₉" }
+              { "label":"₉" },
+              { "label":"!fixedColumnOrder!3" }
             ]
           }
         },
@@ -220,7 +240,8 @@
             "relevant":[
               { "label":"{" },
               { "label":"[" },
-              { "label":"<" }
+              { "label":"<" },
+              { "label":"!fixedColumnOrder!3" }
             ]
           }
         }
@@ -233,7 +254,8 @@
             "relevant":[
               { "label":"⁄" },
               { "label":"⁰" },
-              { "label":"₀" }
+              { "label":"₀" },
+              { "label":"!fixedColumnOrder!3" }
             ]
           }
         },
@@ -243,7 +265,8 @@
             "relevant":[
               { "label":"}" },
               { "label":"]" },
-              { "label":">" }
+              { "label":">" },
+              { "label":"!fixedColumnOrder!3" }
             ]
           }
         }
@@ -268,10 +291,17 @@
         "popup":{
           "relevant":[
             { "label":"ẃ" },
+            { "label":"\u0020|" },
             { "label":"ẁ" },
             { "label":"ŵ" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
             { "label":"ẅ" },
-            { "label":"ẇ" }
+            { "label":"ẇ" },
+            { "label":"\u2002|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -280,10 +310,17 @@
         "popup":{
           "relevant":[
             { "label":"Ẃ" },
+            { "label":"\u0020|" },
             { "label":"Ẁ" },
             { "label":"Ŵ" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
             { "label":"Ẅ" },
-            { "label":"Ẇ" }
+            { "label":"Ẇ" },
+            { "label":"\u2002|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -295,6 +332,7 @@
         "popup":{
           "relevant":[
             { "label":"é" },
+            { "label":"\u0020|" },
             { "label":"è" },
             { "label":"ê" },
             { "label":"ě" },
@@ -303,9 +341,18 @@
             { "label":"ë" },
             { "label":"ė" },
             { "label":"ē" },
-            { "label":"ȩ" },
+            { "label":"\u00A0|" },
             { "label":"ę" },
-            { "label":"ə" }
+            { "label":"ȩ" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"ə" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -314,6 +361,7 @@
         "popup":{
           "relevant":[
             { "label":"É" },
+            { "label":"\u0020|" },
             { "label":"È" },
             { "label":"Ê" },
             { "label":"Ě" },
@@ -322,9 +370,18 @@
             { "label":"Ë" },
             { "label":"Ė" },
             { "label":"Ē" },
-            { "label":"Ȩ" },
+            { "label":"\u00A0|" },
             { "label":"Ę" },
-            { "label":"Ə" }
+            { "label":"Ȩ" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"Ə" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -336,10 +393,22 @@
         "popup":{
           "relevant":[
             { "label":"ŕ" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"ř" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
             { "label":"ṙ" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
             { "label":"ŗ" },
-            { "label":"ɍ" }
+            { "label":"\u2007|" },
+            { "label":"ɍ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -348,10 +417,22 @@
         "popup":{
           "relevant":[
             { "label":"Ŕ" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"Ř" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
             { "label":"Ṙ" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
             { "label":"Ŗ" },
-            { "label":"Ɍ" }
+            { "label":"\u2007|" },
+            { "label":"Ɍ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -362,12 +443,28 @@
         "label":"t",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
             { "label":"ť" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
             { "label":"ṫ" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
             { "label":"ţ" },
             { "label":"ț" },
             { "label":"ŧ" },
-            { "label":"þ" }
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"\u200B|" },
+            { "label":"þ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -375,12 +472,28 @@
         "label":"T",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
             { "label":"Ť" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"Ṫ" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
             { "label":"Ţ" },
             { "label":"Ț" },
-            { "label":"Ṫ" },
             { "label":"Ŧ" },
-            { "label":"Þ" }
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"\u200B|" },
+            { "label":"Þ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -392,14 +505,27 @@
         "popup":{
           "relevant":[
             { "label":"ý" },
+            { "label":"\u0020|" },
             { "label":"ỳ" },
             { "label":"ŷ" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"ỹ" },
             { "label":"ÿ" },
             { "label":"ẏ" },
             { "label":"ȳ" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
             { "label":"ɏ" },
-            { "label":"ĳ" }
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"ĳ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -408,14 +534,27 @@
         "popup":{
           "relevant":[
             { "label":"Ý" },
+            { "label":"\u0020|" },
             { "label":"Ỳ" },
             { "label":"Ŷ" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"Ỹ" },
             { "label":"Ÿ" },
             { "label":"Ẏ" },
             { "label":"Ȳ" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
             { "label":"Ɏ" },
-            { "label":"Ĳ" }
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"Ĳ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -434,13 +573,20 @@
             { "label":"ŭ" },
             { "label":"ũ" },
             { "label":"ü" },
+            { "label":"\u0020|" },
             { "label":"ū" },
             { "label":"ů" },
             { "label":"ų" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
             { "label":"ǘ" },
             { "label":"ǜ" },
             { "label":"ǚ" },
-            { "label":"ǖ" }
+            { "label":"ǖ" },
+            { "label":"\u2002|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -456,13 +602,20 @@
             { "label":"Ŭ" },
             { "label":"Ũ" },
             { "label":"Ü" },
+            { "label":"\u0020|" },
             { "label":"Ū" },
             { "label":"Ů" },
             { "label":"Ų" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
             { "label":"Ǘ" },
             { "label":"Ǜ" },
             { "label":"Ǚ" },
-            { "label":"Ǖ" }
+            { "label":"Ǖ" },
+            { "label":"\u2002|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -474,16 +627,27 @@
         "popup":{
           "relevant":[
             { "label":"í" },
+            { "label":"\u0020|" },
             { "label":"ì" },
             { "label":"î" },
             { "label":"ǐ" },
             { "label":"ĭ" },
             { "label":"ĩ" },
             { "label":"ï" },
+            { "label":"\u00A0|" },
             { "label":"ī" },
+            { "label":"\u2000|" },
             { "label":"į" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
             { "label":"ɨ" },
-            { "label":"ı" }
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"ı" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -492,16 +656,22 @@
         "popup":{
           "relevant":[
             { "label":"Í" },
+            { "label":"\u0020|" },
             { "label":"Ì" },
             { "label":"Î" },
             { "label":"Ǐ" },
             { "label":"Ĭ" },
             { "label":"Ĩ" },
             { "label":"Ï" },
+            { "label":"İ" },
             { "label":"Ī" },
+            { "label":"\u00A0|" },
             { "label":"Į" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
             { "label":"Ɨ" },
-            { "label":"İ" }
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -522,9 +692,18 @@
             { "label":"ö" },
             { "label":"ȯ" },
             { "label":"ō" },
+            { "label":"\u0020|" },
             { "label":"ǫ" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"ø" },
-            { "label":"œ" }
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"œ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -542,9 +721,18 @@
             { "label":"Ö" },
             { "label":"Ȯ" },
             { "label":"Ō" },
+            { "label":"\u0020|" },
             { "label":"Ǫ" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"Ø" },
-            { "label":"Œ" }
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"Œ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -556,8 +744,22 @@
         "popup":{
           "relevant":[
             { "label":"ṕ" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
             { "label":"ṗ" },
-            { "label":"ᵽ" }
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
+            { "label":"ᵽ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -566,8 +768,22 @@
         "popup":{
           "relevant":[
             { "label":"Ṕ" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"Ṗ" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
             { "label":"Ᵽ" },
-            { "label":"Ṗ" }
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -583,6 +799,7 @@
         "popup":{
           "relevant":[
             { "label":"á" },
+            { "label":"\u0020|" },
             { "label":"à" },
             { "label":"â" },
             { "label":"ǎ" },
@@ -592,10 +809,17 @@
             { "label":"ȧ" },
             { "label":"ā" },
             { "label":"å" },
-            { "label":"ă" },
             { "label":"ą" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"ⱥ" },
-            { "label":"æ" }
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"æ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -604,6 +828,7 @@
         "popup":{
           "relevant":[
             { "label":"Á" },
+            { "label":"\u0020|" },
             { "label":"À" },
             { "label":"Â" },
             { "label":"Ǎ" },
@@ -613,10 +838,17 @@
             { "label":"Ȧ" },
             { "label":"Ā" },
             { "label":"Å" },
-            { "label":"Ă" },
             { "label":"Ą" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"Ⱥ" },
-            { "label":"Æ" }
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"Æ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -628,12 +860,27 @@
         "popup":{
           "relevant":[
             { "label":"ś" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
             { "label":"ŝ" },
             { "label":"š" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
             { "label":"ṡ" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
             { "label":"ş" },
             { "label":"ș" },
-            { "label":"ß" }
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"ß" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -642,12 +889,27 @@
         "popup":{
           "relevant":[
             { "label":"Ś" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
             { "label":"Ŝ" },
             { "label":"Š" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
             { "label":"Ṡ" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
             { "label":"Ş" },
             { "label":"Ș" },
-            { "label":"ẞ" }
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"ẞ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -658,11 +920,28 @@
         "label":"d",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
             { "label":"ď" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
             { "label":"ḋ" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
             { "label":"ḑ" },
+            { "label":"\u2008|" },
             { "label":"đ" },
-            { "label":"ð" }
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"\u200B|" },
+            { "label":"\u202F|" },
+            { "label":"ð" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -670,11 +949,28 @@
         "label":"D",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
             { "label":"Ď" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
             { "label":"Ḋ" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
             { "label":"Ḑ" },
+            { "label":"\u2008|" },
             { "label":"Đ" },
-            { "label":"Ð" }
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"\u200B|" },
+            { "label":"\u202F|" },
+            { "label":"Ð" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -685,8 +981,23 @@
         "label":"f",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
             { "label":"ḟ" },
-            { "label":"ꞙ" }
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"ꞙ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -694,8 +1005,23 @@
         "label":"F",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
             { "label":"Ḟ" },
-            { "label":"Ꞙ" }
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"Ꞙ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -707,13 +1033,22 @@
         "popup":{
           "relevant":[
             { "label":"ǵ" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
             { "label":"ĝ" },
             { "label":"ǧ" },
             { "label":"ğ" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
             { "label":"ġ" },
             { "label":"ḡ" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
             { "label":"ģ" },
-            { "label":"ǥ" }
+            { "label":"\u2004|" },
+            { "label":"ǥ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -722,13 +1057,22 @@
         "popup":{
           "relevant":[
             { "label":"Ǵ" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
             { "label":"Ĝ" },
             { "label":"Ǧ" },
             { "label":"Ğ" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
             { "label":"Ġ" },
             { "label":"Ḡ" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
             { "label":"Ģ" },
-            { "label":"Ǥ" }
+            { "label":"\u2004|" },
+            { "label":"Ǥ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -739,12 +1083,23 @@
         "label":"h",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"ĥ" },
             { "label":"ȟ" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
             { "label":"ḧ" },
             { "label":"ḣ" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
             { "label":"ḩ" },
-            { "label":"ħ" }
+            { "label":"\u2006|" },
+            { "label":"ħ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -752,12 +1107,23 @@
         "label":"H",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"Ĥ" },
             { "label":"Ȟ" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
             { "label":"Ḧ" },
             { "label":"Ḣ" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
             { "label":"Ḩ" },
-            { "label":"Ħ" }
+            { "label":"\u2006|" },
+            { "label":"Ħ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -768,8 +1134,23 @@
         "label":"j",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"ĵ" },
-            { "label":"ɉ" }
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"ɉ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -777,8 +1158,23 @@
         "label":"J",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"Ĵ" },
-            { "label":"Ɉ" }
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"Ɉ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -790,9 +1186,22 @@
         "popup":{
           "relevant":[
             { "label":"ḱ" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"ǩ" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
             { "label":"ķ" },
-            { "label":"ꝁ" }
+            { "label":"\u2008|" },
+            { "label":"ꝁ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -801,9 +1210,22 @@
         "popup":{
           "relevant":[
             { "label":"Ḱ" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"Ǩ" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
             { "label":"Ķ" },
-            { "label":"Ꝁ" }
+            { "label":"\u2008|" },
+            { "label":"Ꝁ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -815,10 +1237,22 @@
         "popup":{
           "relevant":[
             { "label":"ĺ" },
-            { "label":"ł" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"ľ" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
             { "label":"ŀ" },
-            { "label":"ļ" }
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"ļ" },
+            { "label":"\u2007|" },
+            { "label":"ł" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -827,10 +1261,22 @@
         "popup":{
           "relevant":[
             { "label":"Ĺ" },
-            { "label":"Ł" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
             { "label":"Ľ" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
             { "label":"Ŀ" },
-            { "label":"Ļ" }
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"Ļ" },
+            { "label":"\u2007|" },
+            { "label":"Ł" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -845,10 +1291,22 @@
         "popup":{
           "relevant":[
             { "label":"ź" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
             { "label":"ẑ" },
             { "label":"ž" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
             { "label":"ż" },
-            { "label":"ƶ" }
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"ƶ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -857,10 +1315,22 @@
         "popup":{
           "relevant":[
             { "label":"Ź" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
             { "label":"Ẑ" },
             { "label":"Ž" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
             { "label":"Ż" },
-            { "label":"Ƶ" }
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"Ƶ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -871,8 +1341,18 @@
         "label":"x",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
             { "label":"ẍ" },
-            { "label":"ẋ" }
+            { "label":"ẋ" },
+            { "label":"\u2005|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -880,8 +1360,18 @@
         "label":"X",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
             { "label":"Ẍ" },
-            { "label":"Ẋ" }
+            { "label":"Ẋ" },
+            { "label":"\u2005|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -893,11 +1383,22 @@
         "popup":{
           "relevant":[
             { "label":"ć" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
             { "label":"ĉ" },
             { "label":"č" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
             { "label":"ċ" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
             { "label":"ç" },
-            { "label":"ȼ" }
+            { "label":"\u2006|" },
+            { "label":"ȼ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -906,11 +1407,22 @@
         "popup":{
           "relevant":[
             { "label":"Ć" },
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
             { "label":"Ĉ" },
             { "label":"Č" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
             { "label":"Ċ" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
             { "label":"Ç" },
-            { "label":"Ȼ" }
+            { "label":"\u2006|" },
+            { "label":"Ȼ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -921,7 +1433,18 @@
         "label":"v",
         "popup":{
           "relevant":[
-            { "label":"ṽ" }
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"ṽ" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -929,7 +1452,18 @@
         "label":"V",
         "popup":{
           "relevant":[
-            { "label":"Ṽ" }
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"Ṽ" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -940,8 +1474,23 @@
         "label":"b",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
             { "label":"ḃ" },
-            { "label":"ƀ" }
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"ƀ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -949,8 +1498,23 @@
         "label":"B",
         "popup":{
           "relevant":[
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"\u2005|" },
             { "label":"Ḃ" },
-            { "label":"Ƀ" }
+            { "label":"\u2006|" },
+            { "label":"\u2007|" },
+            { "label":"\u2008|" },
+            { "label":"\u2009|" },
+            { "label":"\u200A|" },
+            { "label":"Ƀ" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -962,11 +1526,22 @@
         "popup":{
           "relevant":[
             { "label":"ń" },
+            { "label":"\u0020|" },
             { "label":"ǹ" },
+            { "label":"\u00A0|" },
             { "label":"ň" },
+            { "label":"\u2000|" },
             { "label":"ñ" },
+            { "label":"\u2001|" },
             { "label":"ṅ" },
-            { "label":"ņ" }
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"ņ" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -975,11 +1550,22 @@
         "popup":{
           "relevant":[
             { "label":"Ń" },
+            { "label":"\u0020|" },
             { "label":"Ǹ" },
+            { "label":"\u00A0|" },
             { "label":"Ň" },
+            { "label":"\u2000|" },
             { "label":"Ñ" },
+            { "label":"\u2001|" },
             { "label":"Ṅ" },
-            { "label":"Ņ" }
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"Ņ" },
+            { "label":"\u2005|" },
+            { "label":"\u2006|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
@@ -991,7 +1577,17 @@
         "popup":{
           "relevant":[
             { "label":"ḿ" },
-            { "label":"ṁ" }
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"ṁ" },
+            { "label":"\u2005|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       },
@@ -1000,7 +1596,17 @@
         "popup":{
           "relevant":[
             { "label":"Ḿ" },
-            { "label":"Ṁ" }
+            { "label":"\u0020|" },
+            { "label":"\u00A0|" },
+            { "label":"\u2000|" },
+            { "label":"\u2001|" },
+            { "label":"\u2002|" },
+            { "label":"\u2003|" },
+            { "label":"\u2004|" },
+            { "label":"Ṁ" },
+            { "label":"\u2005|" },
+            { "label":"!fixedColumnOrder!0" },
+            { "label":"!fixedColumnOrder!5" }
           ]
         }
       }
